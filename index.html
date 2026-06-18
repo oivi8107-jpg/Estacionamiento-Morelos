@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🅿️ Propuesta Comercial - Sistema Inteligente de Control de Estacionamiento</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f8f9fa;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        section {
+            background: white;
+            margin: 20px 0;
+            padding: 40px 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-align: center;
+            padding: 80px 30px;
+            border-radius: 8px;
+        }
+        
+        .hero h1 {
+            font-size: 2.5em;
+            margin: 20px 0;
+            line-height: 1.2;
+        }
+        
+        .hero p {
+            font-size: 1.2em;
+            margin: 20px 0;
+            opacity: 0.95;
+        }
+        
+        .hero .client {
+            font-size: 1.1em;
+            margin-top: 30px;
+            font-weight: 600;
+        }
+        
+        h2 {
+            color: #667eea;
+            font-size: 2em;
+            margin-bottom: 30px;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+        }
+        
+        h3 {
+            color: #333;
+            margin: 20px 0 10px 0;
+            font-size: 1.3em;
+        }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+        
+        .card {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+        }
+        
+        .card h3 {
+            margin-top: 0;
+        }
+        
+        .card p {
+            color: #666;
+            font-size: 0.95em;
+        }
+        
+        .roles {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+        
+        .role-card {
+            background: linear-gradient(135deg, #667eea15 0%, #764ba215 100%);
+            padding: 25px;
+            border-radius: 8px;
+            border: 2px solid #667eea;
+        }
+        
+        .role-card h4 {
+            color: #667eea;
+            font-size: 1.2em;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            font-weight: 700;
+        }
+        
+        .role-card ul {
+            list-style: none;
+        }
+        
+        .role-card li {
+            padding: 8px 0;
+            padding-left: 25px;
+            position: relative;
+            color: #555;
+        }
+        
+        .role-card li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #667eea;
+            font-weight: bold;
+        }
+        
+        .steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+        
+        .step {
+            text-align: center;
+            padding: 20px;
+        }
+        
+        .step-number {
+            display: inline-block;
+            width: 50px;
+            height: 50px;
+            background: #667eea;
+            color: white;
+            border-radius: 50%;
+            line-height: 50px;
+            font-size: 1.5em;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+        
+        .benefits {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+        
+        .benefit {
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea15 0%, #764ba215 100%);
+            border-radius: 8px;
+            border-top: 4px solid #667eea;
+        }
+        
+        .benefit h3 {
+            margin-top: 0;
+        }
+        
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+            text-align: center;
+        }
+        
+        .stat {
+            padding: 20px;
+            background: #f0f4ff;
+            border-radius: 8px;
+        }
+        
+        .stat-value {
+            font-size: 2.5em;
+            color: #667eea;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        .stat-label {
+            color: #666;
+            font-size: 0.9em;
+            text-transform: uppercase;
+        }
+        
+        .cta {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-align: center;
+            padding: 60px 30px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        
+        .cta h1 {
+            font-size: 2.2em;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+        
+        .cta p {
+            font-size: 1.1em;
+            margin: 20px 0;
+        }
+        
+        .btn {
+            display: inline-block;
+            background: white;
+            color: #667eea;
+            padding: 15px 40px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 20px;
+            cursor: pointer;
+            border: none;
+            font-size: 1em;
+            transition: all 0.3s ease;
+        }
+        
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        
+        .footer-text {
+            text-align: center;
+            color: rgba(255,255,255,0.8);
+            font-size: 0.9em;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div style="font-size: 3em; margin-bottom: 10px;">🅿️</div>
+            <div style="font-size: 0.9em; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 20px;">Propuesta Comercial</div>
+            <h1>Sistema Inteligente de<br>Control de Estacionamiento</h1>
+            <p>Una solución integral para administrar entradas, cobros, personal y flujo de efectivo desde cualquier dispositivo, en tiempo real.</p>
+            <div class="client">Preparado para <strong>Estacionamiento Morelos</strong></div>
+        </section>
+
+        <!-- El Reto -->
+        <section>
+            <h2>🎯 El Reto</h2>
+            <p style="font-size: 1.1em; color: #666; margin-bottom: 30px;"><strong>Los problemas de operar sin un sistema</strong></p>
+            <div class="grid">
+                <div class="card">
+                    <h3>🎫 Tickets en papel</h3>
+                    <p>Se pierden, se manipulan y no dejan rastro confiable de cobros.</p>
+                </div>
+                <div class="card">
+                    <h3>💸 Descuadres de caja</h3>
+                    <p>Difícil saber cuánto se cobró realmente y quién lo recibió.</p>
+                </div>
+                <div class="card">
+                    <h3>🕵️ Falta de control</h3>
+                    <p>Sin visibilidad de cuántos autos hay, ingresos del día o desempeño del personal.</p>
+                </div>
+                <div class="card">
+                    <h3>📉 Decisiones a ciegas</h3>
+                    <p>No hay datos históricos para entender horarios pico ni rentabilidad.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- La Solución -->
+        <section>
+            <h2>✨ La Solución</h2>
+            <p style="font-size: 1.1em; color: #666; margin-bottom: 30px;"><strong>Todo el estacionamiento, bajo control</strong></p>
+            <p>Una plataforma web a la que se accede desde celular, tablet o computadora. Sin instalaciones complicadas, con acceso seguro por usuario y respaldo permanente de la información.</p>
+            <div class="grid">
+                <div class="card">
+                    <h3>⚡ En tiempo real</h3>
+                    <p>Cada movimiento se refleja al instante en todos los dispositivos.</p>
+                </div>
+                <div class="card">
+                    <h3>🔐 Acceso seguro</h3>
+                    <p>Cada persona entra con su propia cuenta y solo ve lo que le corresponde.</p>
+                </div>
+                <div class="card">
+                    <h3>☁️ Siempre disponible</h3>
+                    <p>La información está respaldada y accesible desde cualquier lugar.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Funciones Clave -->
+        <section>
+            <h2>🔧 Funciones Clave</h2>
+            <p style="font-size: 1.1em; color: #666; margin-bottom: 30px;"><strong>¿Qué hace el sistema?</strong></p>
+            <div class="grid">
+                <div class="card">
+                    <h3>🚗 Registro de entrada</h3>
+                    <p>Captura placa y vehículo. Sugiere la marca automáticamente al escribir el modelo.</p>
+                </div>
+                <div class="card">
+                    <h3>📱 Ticket con QR</h3>
+                    <p>El cliente consulta su tiempo y costo escaneando un código, actualizado cada minuto.</p>
+                </div>
+                <div class="card">
+                    <h3>💰 Cobro automático</h3>
+                    <p>Calcula el monto según tarifa y tiempo. Registra el método de pago.</p>
+                </div>
+                <div class="card">
+                    <h3>📊 Tablero en vivo</h3>
+                    <p>Autos activos, ingresos del día y ocupación de un vistazo.</p>
+                </div>
+                <div class="card">
+                    <h3>👥 Control de personal</h3>
+                    <p>Registro de turnos: entrada, salida y horas trabajadas.</p>
+                </div>
+                <div class="card">
+                    <h3>🧾 Cortes de caja</h3>
+                    <p>Cada cajero genera su corte; el sistema suma todo automáticamente.</p>
+                </div>
+                <div class="card">
+                    <h3>🏦 Control de depósitos</h3>
+                    <p>Seguimiento del efectivo desde la caja hasta el banco.</p>
+                </div>
+                <div class="card">
+                    <h3>📈 Reportes históricos</h3>
+                    <p>Toda transacción queda guardada para análisis y auditoría.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experiencia del Cliente -->
+        <section>
+            <h2>😊 Experiencia del Cliente</h2>
+            <p style="font-size: 1.1em; color: #666; margin-bottom: 30px;"><strong>Así de simple para quien estaciona</strong></p>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Llega y registra</h3>
+                    <p>El cajero captura la placa en segundos y entrega su ticket.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Consulta su costo</h3>
+                    <p>Escanea el QR y ve su tiempo y monto estimado en su propio celular.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Paga y sale</h3>
+                    <p>El sistema calcula el total exacto. Pago en efectivo, tarjeta o transferencia.</p>
+                </div>
+            </div>
+            <p style="text-align: center; color: #667eea; font-weight: bold; margin-top: 30px; font-size: 1.1em;">Transparencia total: el cliente nunca tiene sorpresas en el cobro.</p>
+        </section>
+
+        <!-- Control del Dinero -->
+        <section>
+            <h2>💵 Control del Dinero</h2>
+            <p style="font-size: 1.1em; color: #666; margin-bottom: 30px;"><strong>Del cobro al banco, sin fugas</strong></p>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Cajero cobra</h3>
+                    <p>Cada cobro queda registrado con responsable, hora y método.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Genera corte</h3>
+                    <p>Al cerrar turno, el sistema totaliza lo recaudado por ese cajero.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Admin retira</h3>
+                    <p>El efectivo se marca "en tránsito" hacia el banco.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>Deposita</h3>
+                    <p>Se captura el folio bancario y el ciclo se cierra y queda comprobado.</p>
+                </div>
+            </div>
+            <p style="text-align: center; color: #667eea; font-weight: bold; margin-top: 30px; font-size: 1.1em;">Cada peso es trazable de principio a fin. Cero descuadres sin explicación.</p>
+        </section>
+
+        <!-- Accesos por Rol -->
+        <section>
+            <h2>👤 Accesos por Rol</h2>
+            <p style="font-size: 1.1em; color: #666; margin-bottom: 30px;"><strong>Cada quien ve lo que necesita</strong></p>
+            <div class="roles">
+                <div class="role-card">
+                    <h4>🟢 Cajero</h4>
+                    <ul>
+                        <li>Registrar entradas y salidas</li>
+                        <li>Cobrar a clientes</li>
+                        <li>Generar su corte</li>
+                        <li>Ver autos activos</li>
+                    </ul>
+                </div>
+                <div class="role-card">
+                    <h4>🟡 Administrador</h4>
+                    <ul>
+                        <li>Todo lo del cajero</li>
+                        <li>Supervisar al personal</li>
+                        <li>Retirar efectivo</li>
+                        <li>Registrar depósitos</li>
+                    </ul>
+                </div>
+                <div class="role-card">
+                    <h4>🔴 Dueño</h4>
+                    <ul>
+                        <li>Visión total del negocio</li>
+                        <li>Historial completo</li>
+                        <li>Reportes financieros</li>
+                        <li>Control de asistencia</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Beneficios -->
+        <section>
+            <h2>🎁 Beneficios</h2>
+            <p style="font-size: 1.1em; color: #666; margin-bottom: 30px;"><strong>Lo que gana Estacionamiento Morelos</strong></p>
+            <div class="benefits">
+                <div class="benefit">
+                    <h3>🛡️ Seguridad financiera</h3>
+                    <p>Control total del efectivo y eliminación de pérdidas por descuido o manipulación.</p>
+                </div>
+                <div class="benefit">
+                    <h3>⏱️ Agilidad operativa</h3>
+                    <p>Atención más rápida, menos filas y mejor experiencia para el cliente.</p>
+                </div>
+                <div class="benefit">
+                    <h3>📲 Control remoto</h3>
+                    <p>El dueño supervisa el negocio desde su teléfono, esté donde esté.</p>
+                </div>
+                <div class="benefit">
+                    <h3>💡 Decisiones con datos</h3>
+                    <p>Conoce horarios pico, ingresos reales y rendimiento del personal.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Por Qué Este Sistema -->
+        <section>
+            <h2>⭐ Por Qué Este Sistema</h2>
+            <p style="font-size: 1.1em; color: #666; margin-bottom: 30px;"><strong>Hecho a la medida de tu operación</strong></p>
+            <div class="stats">
+                <div class="stat">
+                    <div class="stat-value">100%</div>
+                    <div class="stat-label">Trazabilidad del efectivo</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value">0</div>
+                    <div class="stat-label">Instalaciones complejas</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value">24/7</div>
+                    <div class="stat-label">Acceso a tu información</div>
+                </div>
+            </div>
+            <p style="text-align: center; color: #666; margin-top: 30px;">No es un software genérico: se adapta a tus tarifas, tu personal y tu forma de trabajar, con la posibilidad de crecer junto con tu negocio.</p>
+        </section>
+
+        <!-- CTA Final -->
+        <section class="cta">
+            <div style="font-size: 2.5em; margin-bottom: 10px;">🤝</div>
+            <h1>Démosle control y orden<br>a tu estacionamiento</h1>
+            <p>Listo para una demostración en vivo adaptada a la operación de Estacionamiento Morelos.</p>
+            <button class="btn" onclick="alert('¡Agendemos una demo! Contacta con nosotros para más información.')">Agendemos una demo</button>
+            <div class="footer-text">
+                Propuesta sin compromiso · Solución personalizable
+            </div>
+        </section>
+    </div>
+</body>
+</html>
